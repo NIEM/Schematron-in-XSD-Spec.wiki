@@ -1,1 +1,1 @@
-Welcome to the Schematron-in-XSD-Spec wiki!
+See the [latest pre-release draft of the spec](https://rawgit.com/NIEM/Schematron-in-XSD-Spec/dev-release/schematron-in-xsd.html).
